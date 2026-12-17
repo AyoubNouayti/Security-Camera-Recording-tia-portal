@@ -101,12 +101,5 @@ Toute modification doit être validée pour garantir :
 - la conformité aux normes locales ;
 - la sécurité du réseau industriel ;
 - la gestion correcte des vidéos et données personnelles.
-## À propos du projet
-
-- Projet identifié : **TIA Portal V17**
-- Automate détecté : **S7-1200**
-- CPU détecté : **CPU 1214C AC/DC/Rly**
-- Référence détectée : **6ES7 214-1BG40-0XB0**
-- Variables identifiées : `camera`, `hw_device`, `security_light`, `tag_1`, `tag_2`
-- HMI, blocs PLC détaillés et flux d'enregistrement : à vérifier directement
-  dans TIA Portal
+## Auteur 
+**AYOUB NOUAYTI**
