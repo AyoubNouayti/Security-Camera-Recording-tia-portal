@@ -25,7 +25,7 @@ Les éléments identifiables dans les métadonnées internes indiquent notamment
 Ces éléments doivent être interprétés comme des informations de configuration
 présentes dans le projet, sans supposer davantage de logique fonctionnelle.
 
-## Architecture fonctionnelle probable
+## Architecture fonctionnelle 
 
 ```mermaid
 flowchart LR
