@@ -101,23 +101,7 @@ Toute modification doit être validée pour garantir :
 - la conformité aux normes locales ;
 - la sécurité du réseau industriel ;
 - la gestion correcte des vidéos et données personnelles.
-
-## Organisation Git recommandée
-
-TIA Portal produit de nombreux fichiers internes binaires ou générés. Git est
-utile pour sauvegarder des versions complètes, mais les comparaisons de code
-classique ne seront pas toujours pertinentes.
-
-Recommandations :
-
-- archiver une copie complète du projet avant les modifications majeures ;
-- utiliser des archives TIA Portal lorsque possible ;
-- conserver les fichiers sous un dossier local synchronisé avec précaution ;
-- éviter les modifications simultanées du même projet ;
-- fermer TIA Portal avant toute synchronisation OneDrive ou sauvegarde Git ;
-- éviter de mettre des mots de passe, clés ou certificats dans le projet.
-
-## État actuel
+## À propos du projet
 
 - Projet identifié : **TIA Portal V17**
 - Automate détecté : **S7-1200**
